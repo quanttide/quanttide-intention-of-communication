@@ -1,1 +1,1 @@
-# quanttide-intention-of-communication
+# quanttide-intention-of-communication-management
